@@ -3,39 +3,75 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>El Feneri Premium</title>
-<meta name="description" content="El Feneri Premium – LED fener, çakar, SOS, Mors kodu ve renkli ekran ışığı.">
+<title>ansymapp Uygulamaları</title>
+<meta name="description" content="ansymapp – El Feneri Premium ve Kafa Yakan Oyunlar. Ahmet SAYMA tarafından geliştirilen Android uygulamaları.">
 <link rel="icon" href="icon.png">
 <style>
   :root { --bg:#0B0D12; --card:#151821; --fg:#EEF0F5; --muted:#A3AABA; --amber:#F5B41A; --line:#262A35; }
   * { box-sizing:border-box; }
   body { margin:0; background:radial-gradient(120% 80% at 50% 0%, #1B1F2A 0%, var(--bg) 60%); color:var(--fg);
          font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.6; min-height:100vh; }
-  main { max-width:640px; margin:0 auto; padding:56px 16px 48px; text-align:center; }
-  img.icon { width:132px; height:132px; border-radius:30px; box-shadow:0 18px 50px rgba(0,0,0,.55), 0 0 60px rgba(245,180,26,.18); }
-  h1 { margin:24px 0 6px; font-size:2.1rem; line-height:1.15; }
+  main { max-width:720px; margin:0 auto; padding:48px 16px 40px; }
+  header { text-align:center; margin-bottom:32px; }
+  h1 { margin:0 0 6px; font-size:2rem; line-height:1.15; }
   h1 span { color:var(--amber); }
-  p.lead { margin:0 auto 28px; color:var(--muted); max-width:460px; }
-  .links { display:flex; flex-direction:column; gap:12px; max-width:380px; margin:0 auto; }
-  a.btn { display:block; padding:14px 18px; border-radius:14px; text-decoration:none; font-weight:600;
-          background:var(--card); color:var(--fg); border:1px solid var(--line); }
+  header p { margin:0; color:var(--muted); }
+  .apps { display:grid; gap:16px; }
+  .app { display:flex; gap:18px; align-items:flex-start; background:var(--card); border:1px solid var(--line);
+         border-radius:20px; padding:20px; }
+  .app img { width:84px; height:84px; border-radius:20px; flex-shrink:0; box-shadow:0 10px 30px rgba(0,0,0,.45); }
+  .app h2 { margin:0 0 4px; font-size:1.25rem; }
+  .app p { margin:0 0 14px; color:var(--muted); font-size:.95rem; }
+  .links { display:flex; flex-wrap:wrap; gap:8px; }
+  a.btn { display:inline-block; padding:9px 14px; border-radius:12px; text-decoration:none; font-weight:600; font-size:.9rem;
+          background:transparent; color:var(--fg); border:1px solid var(--line); }
   a.btn.primary { background:var(--amber); color:#14110A; border-color:var(--amber); }
-  a.btn:hover { filter:brightness(1.08); }
-  footer { margin-top:40px; color:var(--muted); font-size:.9rem; }
+  a.btn:hover { filter:brightness(1.1); }
+  footer { margin-top:36px; text-align:center; color:var(--muted); font-size:.9rem; }
   footer a { color:var(--muted); }
+  @media (max-width:480px) {
+    .app { flex-direction:column; align-items:center; text-align:center; }
+    .links { justify-content:center; }
+  }
 </style>
 </head>
 <body>
 <main>
-  <img class="icon" src="icon.png" alt="El Feneri Premium simgesi">
-  <h1>El Feneri <span>Premium</span></h1>
-  <p class="lead">Tek dokunuşla parlak LED fener: parlaklık ayarı, çakar, SOS, Mors kodu ve renkli ekran ışığı.</p>
-  <div class="links">
-    <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.elfeneri.flashlight">Google Play'de indir</a>
-    <a class="btn" href="https://sites.google.com/view/elfeneripremium-gizlilik">Gizlilik Politikası / Privacy Policy</a>
-    <a class="btn" href="mailto:ansymapp@gmail.com">İletişim: ansymapp@gmail.com</a>
-  </div>
-  <footer>© 2026 Ahmet SAYMA</footer>
+  <header>
+    <h1>ansym<span>app</span></h1>
+    <p>Ahmet SAYMA tarafından geliştirilen Android uygulamaları</p>
+  </header>
+
+  <section class="apps">
+    <article class="app">
+      <img src="kafa-yakan.png" alt="Kafa Yakan Oyunlar simgesi">
+      <div>
+        <h2>Kafa Yakan Oyunlar</h2>
+        <p>Yüzlerce kafa yakan bulmaca, günlük bilmece, oyun salonu ve iki kişilik Kafa Kafaya düellosu.</p>
+        <div class="links">
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.kafayakan.zeka">Google Play'de indir</a>
+          <a class="btn" href="https://sites.google.com/view/kafayakan-gizlilik/ana-sayfa">Gizlilik Politikası</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="app">
+      <img src="icon.png" alt="El Feneri Premium simgesi">
+      <div>
+        <h2>El Feneri Premium</h2>
+        <p>Tek dokunuşla parlak LED fener: parlaklık ayarı, çakar, SOS, Mors kodu ve renkli ekran ışığı.</p>
+        <div class="links">
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.elfeneri.flashlight">Google Play'de indir</a>
+          <a class="btn" href="https://sites.google.com/view/elfeneripremium-gizlilik">Gizlilik Politikası</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    İletişim: <a href="mailto:ansymapp@gmail.com">ansymapp@gmail.com</a><br>
+    © 2026 Ahmet SAYMA
+  </footer>
 </main>
 </body>
 </html>
