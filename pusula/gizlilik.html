@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pusula – Gizlilik Politikası</title>
+<style>
+  :root { --ink:#16202c; --dim:#4f5b69; --line:#d9dee5; --accent:#8a5a12; --bg:#fbfaf7; --fill:#fff3c4; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 "Segoe UI",Roboto,system-ui,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:28px; line-height:1.2; margin:0 0 4px; }
+  h2 { font-size:19px; margin:32px 0 8px; padding-top:16px; border-top:1px solid var(--line); }
+  h3 { font-size:16px; margin:20px 0 6px; }
+  p, li { color:var(--ink); }
+  .meta { color:var(--dim); font-size:14px; margin:0 0 24px; }
+  table { width:100%; border-collapse:collapse; font-size:14.5px; margin:8px 0; }
+  th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--dim); font-weight:600; }
+  .fill { background:var(--fill); padding:0 4px; border-radius:3px; }
+  a { color:var(--accent); }
+  .lang { font-size:14px; color:var(--dim); }
+</style>
+</head>
+<body>
+<main>
+
+<!--
+  Yayın: GitHub Pages → https://ansymapp.github.io/pusula/gizlilik.html (kaynak: ansymapp/ansymapp.github.io)
+-->
+
+<p class="lang"><a href="#en">English version below</a></p>
+
+<h1>Pusula – Gizlilik Politikası</h1>
+<p class="meta">Yürürlük tarihi: 17 Aralık 2026 · Uygulama: Pusula (Android, paket adı <code>com.kamerapusula.app</code>)<br>Geliştirici: Ahmet SAYMA (ansymapp) · İletişim: <a href="mailto:ansymapp@gmail.com">ansymapp@gmail.com</a></p>
+
+<p>Pusula, telefonunuzun sensörleriyle yön gösteren bir pusula uygulamasıdır. Bu metin uygulamanın hangi bilgileri kullandığını, bunları nerede işlediğini ve kimlerle paylaşıldığını açıklar. Kısaca: <strong>pusula, konum ve kamera özelliklerinin tamamı telefonunuzda çalışır; biz hiçbir kişisel veriyi kendi sunucumuza göndermeyiz, çünkü bir sunucumuz yoktur.</strong> Uygulamada üçüncü taraf olarak yalnızca Google'ın reklam hizmeti bulunur.</p>
+
+<h2>1. Hesap yok, sunucu yok</h2>
+<p>Uygulamayı kullanmak için hesap açmanız gerekmez. Adınız, e-postanız, telefon numaranız ya da kişileriniz istenmez. Geliştirici olarak kullanıcı verisini saklayan bir sunucumuz yoktur.</p>
+
+<h2>2. Telefonda kalan bilgiler</h2>
+<table>
+  <tr><th>Bilgi</th><th>Ne için</th><th>Nerede</th></tr>
+  <tr><td>Hareket ve manyetik alan sensörleri</td><td>Yönü, eğimi ve kalibrasyon durumunu hesaplamak</td><td>Yalnızca telefonda, anlık; kaydedilmez</td></tr>
+  <tr><td>Konum (<em>isteğe bağlı izin</em>)</td><td>Gerçek kuzey (manyetik sapma), koordinat, yükseklik, güneş ve ay yönü, Kıble yönü</td><td>Yalnızca telefonda; uygulama tarafından hiçbir yere gönderilmez. Widget'ın gösterebilmesi için yalnızca son bilinen konum telefonda saklanır.</td></tr>
+  <tr><td>Kaydettiğiniz yerler (<em>isteğe bağlı</em>)</td><td>Pusula ekranında işaretlediğiniz konumların adı ve koordinatı; kadranda hedefin yönü ve mesafesi</td><td>Telefonda saklanır; uygulama hiçbir yere göndermez. Android yedeklemesi açıksa ayarlarla birlikte Google hesabınızın yedeğine dahil olabilir (yeni telefona geçişte yerleriniz korunur). Silmek için yerin yanındaki × düğmesi.</td></tr>
+  <tr><td>Kamera (<em>isteğe bağlı izin</em>)</td><td>Kamera pusulası görünümü; yalnızca siz deklanşöre bastığınızda fotoğraf</td><td>Canlı görüntü kaydedilmez. Çektiğiniz fotoğraflar telefonunuzun <code>Pictures/Pusula</code> klasörüne kaydedilir</td></tr>
+  <tr><td>Uygulama ayarları</td><td>Kadran türü, birimler, tercihleriniz</td><td>Telefonda. Android yedeklemesi açıksa Google hesabınızın yedeğine dahil olabilir</td></tr>
+</table>
+
+<h3>Konum paylaşma ve koordinat girme</h3>
+<p>“Konumu paylaş” düğmesine bastığınızda koordinatlarınız ve bir harita bağlantısı yalnızca sizin seçtiğiniz uygulamaya (ör. mesajlaşma, e-posta) gönderilir; uygulama bunu kendiliğinden yapmaz. Elle girdiğiniz ya da başka bir uygulamadan “Pusula ile aç” diyerek gönderdiğiniz koordinatlar yalnızca kayıtlı yerlerinize eklenir.</p>
+
+<h3>Fotoğraf damgası</h3>
+<p>“Fotoğrafa damga bas” ayarı açıkken çektiğiniz fotoğrafa yön, tarih ve saat; konum izni verdiyseniz koordinat ve yükseklik hem görsel olarak hem de dosyanın EXIF bilgisine yazılır. Fotoğrafı başkasıyla paylaşırsanız bu bilgiler de paylaşılmış olur. Damgayı Ayarlar'dan kapatabilirsiniz.</p>
+
+<h2>3. Reklamlar: Google AdMob</h2>
+<p>Uygulama ücretsizdir ve Google AdMob üzerinden reklam gösterir. Reklam, ekranın altındaki ayrı bir şeritte gösterilir; isteğe bağlı olarak ödüllü video da izleyebilirsiniz. Reklam hizmeti için telefonunuzda Google Mobile Ads SDK'sı çalışır ve <strong>Google</strong> şu bilgileri toplayabilir:</p>
+<ul>
+  <li><strong>Reklam kimliği</strong> (Android reklam kimliği) ve cihaz bilgileri (model, işletim sistemi sürümü, dil)</li>
+  <li><strong>IP adresi</strong> ve buna dayalı <strong>yaklaşık konum</strong> (şehir/ülke düzeyi). Uygulama, GPS konumunuzu reklam hizmetine vermez.</li>
+  <li><strong>Reklam etkileşimleri</strong> (gösterim, tıklama) ve reklamın düzgün çalışması için <strong>teşhis bilgileri</strong></li>
+</ul>
+<p>Bu bilgiler reklam göstermek, reklam performansını ölçmek ve sahtekârlığı önlemek için kullanılır. Google'ın bu verileri nasıl işlediği: <a href="https://policies.google.com/technologies/partner-sites">Google iş ortaklarının sitelerini ve uygulamalarını kullandığınızda Google'ın verileri nasıl kullandığı</a> · <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.</p>
+
+<h3>İzin (onay)</h3>
+<p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılara, kişiselleştirilmiş reklam için Google'ın onay penceresi (User Messaging Platform) gösterilir. Onay vermezseniz uygulama tam işlevli çalışmaya devam eder; ödeme ya da ek koşul istenmez. Tercihinizi istediğiniz zaman <strong>Ayarlar › Reklam ve gizlilik › Gizlilik seçenekleri</strong> bölümünden değiştirebilirsiniz.</p>
+
+<h3>Reklam kimliğinizi yönetmek</h3>
+<p>Android ayarlarından (Gizlilik › Reklamlar) reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.</p>
+
+<h2>4. Veri satışı ve paylaşımı</h2>
+<p>Geliştirici olarak kişisel verilerinizi satmayız ve kimseyle paylaşmayız. Yukarıda açıklanan reklam verileri doğrudan Google'ın SDK'sı tarafından işlenir.</p>
+
+<h2>5. Güvenlik</h2>
+<p>Reklam hizmetiyle kurulan bağlantılar şifrelidir (HTTPS). Uygulamanın kendisi internet üzerinden başka bir veri göndermez.</p>
+
+<h2>6. Verilerinizin silinmesi</h2>
+<p>Sunucumuzda size ait veri bulunmadığı için silinecek bir hesap yoktur. Telefondaki ayarları silmek için uygulamayı kaldırmanız ya da Android ayarlarından uygulama verilerini temizlemeniz yeterlidir. Çektiğiniz fotoğraflar galerinizde kalır; dilediğiniz zaman silebilirsiniz.</p>
+
+<h2>7. Çocuklar</h2>
+<p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamaz.</p>
+
+<h2>8. Değişiklikler</h2>
+<p>Bu politika değişirse güncel metin bu adreste yayınlanır ve yukarıdaki yürürlük tarihi güncellenir.</p>
+
+<h2>9. İletişim</h2>
+<p>Sorularınız için: <a href="mailto:ansymapp@gmail.com">ansymapp@gmail.com</a></p>
+
+<hr id="en" style="margin:48px 0 0; border:0; border-top:2px solid var(--line);">
+
+<h1 style="margin-top:32px">Pusula (Compass) – Privacy Policy</h1>
+<p class="meta">Effective date: 17 December 2026 · App: Pusula (Android, package <code>com.kamerapusula.app</code>)<br>Developer: Ahmet SAYMA (ansymapp) · Contact: <a href="mailto:ansymapp@gmail.com">ansymapp@gmail.com</a></p>
+
+<p>Pusula is a compass app that uses your phone's sensors. In short: <strong>the compass, location and camera features run entirely on your phone. We do not send any personal data to a server of our own, because we have none.</strong> The only third party in the app is Google's advertising service.</p>
+
+<h2>1. No account, no server</h2>
+<p>No account is required. We do not ask for your name, email, phone number or contacts, and the developer operates no server that stores user data.</p>
+
+<h2>2. Information that stays on your phone</h2>
+<table>
+  <tr><th>Information</th><th>Purpose</th><th>Where</th></tr>
+  <tr><td>Motion and magnetic sensors</td><td>Heading, tilt and calibration status</td><td>On the phone only, in real time; not stored</td></tr>
+  <tr><td>Location (<em>optional permission</em>)</td><td>True north (magnetic declination), coordinates, altitude, sun and moon direction, Qibla</td><td>On the phone only; never transmitted by the app. Only the last known location is kept on the phone so the home-screen widget can use it.</td></tr>
+  <tr><td>Places you save (<em>optional</em>)</td><td>Name and coordinates of the locations you pin on the compass screen; direction and distance to the chosen target</td><td>Stored on the phone; the app never transmits them. If Android backup is on, they may be included in your Google account backup together with your settings (so your places move to a new phone). Delete a place with the × next to it.</td></tr>
+  <tr><td>Camera (<em>optional permission</em>)</td><td>Camera compass view; a photo only when you press the shutter</td><td>The live view is not recorded. Photos you take are saved to <code>Pictures/Pusula</code> on your phone</td></tr>
+  <tr><td>App settings</td><td>Dial style, units, preferences</td><td>On the phone. If Android backup is on, they may be included in your Google account backup</td></tr>
+</table>
+
+<h3>Sharing your location and entering coordinates</h3>
+<p>When you tap “Share location”, your coordinates and a map link are sent only to the app you choose (for example a messenger or e-mail); the app never does this on its own. Coordinates you type in, or open from another app with “Open with Pusula”, are only added to your saved places.</p>
+
+<h3>Photo stamp</h3>
+<p>When “Stamp photos” is on, the heading, date and time — and, if you granted location, the coordinates and altitude — are written onto the photo and into its EXIF data. If you share the photo, this information is shared with it. You can turn the stamp off in Settings.</p>
+
+<h2>3. Advertising: Google AdMob</h2>
+<p>The app is free and shows ads through Google AdMob, in a separate strip at the bottom of the screen; you may also choose to watch an optional rewarded video. The Google Mobile Ads SDK runs on your phone and <strong>Google</strong> may collect:</p>
+<ul>
+  <li>the <strong>advertising ID</strong> and device information (model, OS version, language)</li>
+  <li>your <strong>IP address</strong> and the <strong>approximate location</strong> derived from it (city/country level). The app does not pass your GPS location to the ad service.</li>
+  <li><strong>ad interactions</strong> (impressions, clicks) and <strong>diagnostics</strong> needed for ads to work</li>
+</ul>
+<p>This is used to serve and measure ads and to prevent fraud. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h3>Consent</h3>
+<p>Users in the European Economic Area, the United Kingdom and Switzerland are shown Google's consent form (User Messaging Platform) for personalised ads. If you do not consent, the app keeps working fully; no payment or extra condition is required. You can change your choice at any time under <strong>Settings › Ads and privacy › Privacy options</strong>.</p>
+
+<h3>Managing your advertising ID</h3>
+<p>You can reset or delete your advertising ID in Android settings (Privacy › Ads).</p>
+
+<h2>4. Selling and sharing</h2>
+<p>We do not sell or share your personal data. The advertising data described above is processed directly by Google's SDK.</p>
+
+<h2>5. Security</h2>
+<p>Connections to the advertising service are encrypted (HTTPS). The app itself sends no other data over the internet.</p>
+
+<h2>6. Deleting your data</h2>
+<p>There is no account to delete because we hold no data about you. To remove the settings stored on your phone, uninstall the app or clear its data in Android settings. Photos you took remain in your gallery until you delete them.</p>
+
+<h2>7. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect personal data from children.</p>
+
+<h2>8. Changes</h2>
+<p>If this policy changes, the updated text will be published at this address and the effective date above will be updated.</p>
+
+<h2>9. Contact</h2>
+<p>Questions: <a href="mailto:ansymapp@gmail.com">ansymapp@gmail.com</a></p>
+
+</main>
+</body>
+</html>
